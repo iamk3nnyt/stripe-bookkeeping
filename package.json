@@ -1,0 +1,16 @@
+{
+  "name": "stripe-bookkeeping",
+  "version": "0.1.0",
+  "description": "Export Swedish bookkeeping records from any Stripe account",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "stripe-bookkeeping": "index.mjs"
+  },
+  "files": [
+    "index.mjs"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
