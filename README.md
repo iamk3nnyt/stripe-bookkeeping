@@ -31,3 +31,8 @@ Files are saved to `<outDir>/bokforing-<slug>-<period>/`. Running the same perio
 
 - The summary covers SEK only. Other currencies are in the CSV files and flagged in `LASMIG.txt`.
 - VAT assumes every price includes VAT at the same rate. It does not handle foreign VAT, OSS or reverse charge.
+- Reverse-charge VAT on Stripe's own fees is not calculated. The summary includes a reminder to check it with your accountant.
+
+## License
+
+MIT

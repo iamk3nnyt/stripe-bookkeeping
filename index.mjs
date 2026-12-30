@@ -380,6 +380,9 @@ const lines = [
   ),
   "  Avgiftsfakturan räknas på när avgiften uppstod, transaktionslistan på",
   "  när den drogs – små skillnader vid månadsskiften är väntade.",
+  "  OBS: Stripe debiterar normalt ingen moms på avgifter till svenska företag.",
+  "  Eventuell omvänd betalningsskyldighet är inte beräknad här – stäm av med",
+  "  din redovisningskonsult.",
   "",
   "Saldo och utbetalningar",
   ...(balanceOf("starting_balance") !== null

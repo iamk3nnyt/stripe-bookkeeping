@@ -2,6 +2,7 @@
   "name": "stripe-bookkeeping",
   "version": "0.1.0",
   "description": "Export Swedish bookkeeping records from any Stripe account",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "bin": {
